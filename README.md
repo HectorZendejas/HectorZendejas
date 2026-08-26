@@ -1,38 +1,55 @@
-### Olá, eu sou o Hector 👋
+<div align="center">
 
-Estudante de Ciência da Computação na UNIFOR (formatura prevista) e Estagiário de Customer Success & IA na **Deepful AI**, onde construo simulações de role-play com IA para treinamento de forças de venda farmacêuticas (prompts, rubricas de avaliação e scripts de visita).
+# Hector Zendejas Rebouças
 
-- 🌎 Trilíngue: Português, Espanhol e Inglês (cidadão americano de nascimento)
-- 🧠 Interesses: Machine Learning, Visão Computacional, Sistemas de Dados, Desenvolvimento Full Stack
-- 🎓 Ciências da Computação — UNIFOR (2023–atual)
-- 🎸 Fora do código: roadie, produtor técnico e fotógrafo de eventos ao vivo
+**Computer Science Student · AI & Customer Success Intern @ Deepful AI**
 
----
+[hectorzr10@gmail.com](mailto:hectorzr10@gmail.com) &nbsp;·&nbsp; [YouTube](https://youtube.com/@hectorzere) &nbsp;·&nbsp; [GitHub](https://github.com/HectorZendejas)
 
-### 🔭 Projetos em destaque
+</div>
 
-| Projeto | Descrição |
+<br>
+
+Computer Science undergraduate at Universidade de Fortaleza (UNIFOR), currently working as an AI & Customer Success intern at **Deepful AI**, building AI-driven role-play simulations and evaluation rubrics for pharmaceutical sales training. Trilingual (English, Spanish, Portuguese), with a background spanning the United States, Mexico, and Brazil. Focused on machine learning, computer vision, and full-stack development.
+
+<br>
+
+## Technical Skills
+
+**Languages** &nbsp;`Java` `Python` `JavaScript` `C++` `GDScript`
+
+**Web & Backend** &nbsp;`React` `Node.js` `HTML/CSS` `MySQL` `MongoDB`
+
+**Data & Machine Learning** &nbsp;`scikit-learn` `YOLOv8` `Pandas` `Docker` `Node-RED`
+
+<br>
+
+## Featured Projects
+
+| Project | Summary |
 |---|---|
-| [🎓 TCC — Previsão de Preços de Passagens Aéreas](https://github.com/HectorZendejas/Teste-do-TCC) | Comparação de Random Forest, XGBoost e LSTM para previsão de preços de passagens aéreas na Índia |
-| [💊 Detecção de Comprimidos com YOLOv8](https://github.com/HectorZendejas/Detec-o-de-Comprimidos-em-Cartelas) | Fine-tuning de YOLOv8 para detectar comprimidos em cartelas blister (visão computacional aplicada à saúde) |
-| [🏠 House Prices — Ridge Regression](https://github.com/HectorZendejas/Av2CienciasDeDadosDesenvolvimento) | Pipeline de ML com feature engineering, RMSLE 0.112 e R² ≈ 0.934 |
-| [🕸️ Simulador de Busca em Redes P2P](https://github.com/HectorZendejas/Trabalho7-) | Rede P2P com 6 algoritmos de busca, CLI e interface web (Flask) com visualização de grafo |
-| [🗄️ Processador de Consultas SQL](https://github.com/HectorZendejas/Processador-de-Consultas) | Conversão de SQL para álgebra relacional com otimização heurística e interface gráfica |
-| [🧠 Redes Neurais Artificiais](https://github.com/HectorZendejas/Redes-Neurais-Artificiais) | Perceptron, ADALINE, MLP e RBF implementados do zero |
+| **[Capstone — Airline Ticket Price Prediction](https://github.com/HectorZendejas/Teste-do-TCC)** | Undergraduate thesis comparing Random Forest, XGBoost, and LSTM models for predicting domestic airline prices in India. |
+| **[Pill Detection with YOLOv8](https://github.com/HectorZendejas/Detec-o-de-Comprimidos-em-Cartelas)** | Fine-tuned YOLOv8 to detect pills in blister packs, supporting automated medication adherence tracking. |
+| **[House Price Prediction](https://github.com/HectorZendejas/Av2CienciasDeDadosDesenvolvimento)** | Ridge Regression pipeline with engineered features — RMSLE 0.112, R² ≈ 0.934. |
+| **[P2P Network Search Simulator](https://github.com/HectorZendejas/Trabalho7-)** | Simulates six search algorithms over a peer-to-peer network, with a CLI and a Flask-based web interface with graph visualization. |
+| **[Neural Networks from Scratch](https://github.com/HectorZendejas/Redes-Neurais-Artificiais)** | Perceptron, ADALINE, MLP, and RBF networks implemented without external ML frameworks. |
+| **[Full-Stack Calorie Calculator](https://github.com/HectorZendejas/Calculadora-Calorias)** | Tracks caloric intake and expenditure with external API integration and state management. |
 
----
+<br>
 
-### 🛠️ Stack
+## GitHub Activity
 
-**Linguagens:** Java · Python · JavaScript · C++ · GDScript  
-**Web/Apps:** HTML, CSS, React, Node.js  
-**Dados:** MySQL, MongoDB, Excel, RStudio  
-**IA/ML:** scikit-learn, YOLOv8, redes neurais implementadas do zero  
-**Outros:** Node-RED, Docker Compose, ESP32/Wokwi
+<div align="center">
 
----
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=HectorZendejas&show_icons=true&hide_border=true&theme=default&hide_title=true" />
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HectorZendejas&layout=compact&hide_border=true&theme=default&hide_title=true" />
 
-### 📫 Contato
+</div>
 
-- ✉️ hectorzr10@gmail.com
-- ▶️ [YouTube](https://youtube.com/@hectorzere)
+<br>
+
+<div align="center">
+
+*Reach out via [email](mailto:hectorzr10@gmail.com) or check out more on [YouTube](https://youtube.com/@hectorzere).*
+
+</div>
