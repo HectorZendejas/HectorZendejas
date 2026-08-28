@@ -2,7 +2,7 @@
 
 # Hector Zendejas Rebouças
 
-### Computer Science Student · AI & Customer Success Intern @ Deepful AI
+### Computer Science Student · AI & Customer Success Intern
 
 <p>
   <a href="mailto:hectorzr10@gmail.com">
